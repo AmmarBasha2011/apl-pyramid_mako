@@ -1,20 +1,20 @@
 {
-  "name": "pyramid_mako",
-  "package": "pyramid_mako",
-  "version": "1.0.0",
-  "title": "مكتبة pyramid_mako — مكتبة pyramid_mako للغة APL للغة APL",
-  "description": "مكتبة pyramid_mako للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_mako.",
-  "entry": "pyramid_mako_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyramid_mako"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyramid_mako"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_mako"
+ "name": "pyramid_mako",
+ "package": "pyramid_mako",
+ "version": "1.0.0",
+ "title": "مكتبة pyramid_mako للغة APL",
+ "description": "مكتبة pyramid_mako للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_mako.",
+ "entry": "pyramid_mako_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyramid_mako"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyramid_mako"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_mako"
 }
