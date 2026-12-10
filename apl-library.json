@@ -3,7 +3,7 @@
  "package": "pyramid_mako",
  "version": "1.0.0",
  "title": "مكتبة pyramid_mako للغة APL",
- "description": "مكتبة pyramid_mako للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_mako.",
+ "description": "ربط قوالب Mako بإطار Pyramid بأسماء عربية: البحث والخيارات.",
  "entry": "pyramid_mako_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
